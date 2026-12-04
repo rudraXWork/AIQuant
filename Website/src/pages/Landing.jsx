@@ -2,37 +2,30 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import aiquantLogo from '../assets/image.png';
 
-const STATS = [
-  { label: 'Active traders', value: '250K+' },
-  { label: 'Paper trades placed', value: '10M+' },
-  { label: 'Markets covered', value: '45+ global' },
-  { label: 'No-credit-card trials', value: '100% free' },
-];
-
 const FEATURES = [
   {
-    title: 'Real-time market data',
-    body: 'Stream live NSE/BSE prices, depth, and movers in one cockpit.',
+    title: 'Indian stock prices',
+    body: 'Follow prices for supported NSE and BSE stocks.',
   },
   {
-    title: 'AI-driven insights',
-    body: 'Signal layers that flag trend shifts, volatility spikes, and momentum.',
+    title: 'Market insights',
+    body: 'Explore AI-generated signals alongside market charts.',
   },
   {
-    title: 'Paper trading mode',
-    body: 'Practice with virtual cash and realistic fills without risk.',
+    title: 'Paper trading',
+    body: 'Practice placing buy and sell orders with virtual funds.',
   },
   {
-    title: 'Portfolio intelligence',
-    body: 'Track P&L, exposure, and allocation with clean summaries.',
+    title: 'Portfolio tracking',
+    body: 'See your simulated holdings, gains, and losses.',
   },
   {
-    title: 'Strategy sandbox',
-    body: 'Backtest ideas and compare outcomes with leaderboard benchmarks.',
+    title: 'Order history',
+    body: 'Review your past orders and see which ones filled.',
   },
   {
-    title: 'Secure access',
-    body: 'OTP login, wallet overview, and privacy-first data handling.',
+    title: 'Virtual wallet',
+    body: 'Add practice funds whenever you need them. No payment required.',
   },
 ];
 
@@ -40,17 +33,17 @@ const STEPS = [
   {
     step: '01',
     title: 'Create your account',
-    body: 'Register in seconds and unlock a $100,000 paper wallet.',
+    body: 'Sign up and add virtual funds to your paper wallet.',
   },
   {
     step: '02',
-    title: 'Practice & trade',
-    body: 'Use live prices, insights, and charts to test every idea.',
+    title: 'Place a paper trade',
+    body: 'Pick an Indian stock and place a simulated buy or sell order.',
   },
   {
     step: '03',
-    title: 'Analyze & improve',
-    body: 'Review performance, spot strengths, and iterate faster.',
+    title: 'Review the result',
+    body: 'Check your order history and see how the trade affected your portfolio.',
   },
 ];
 
@@ -71,17 +64,14 @@ const Landing = () => {
               AIQuant
             </div>
           </div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
-            Live + paper trading platform
-          </div>
           <div className="space-y-4">
             <h1 className="landing-heading text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
-              Paper trading meets
-              <span className="text-emerald-400"> real-time AI insights</span>
+              Learn to trade
+              <span className="text-emerald-400"> Indian stocks</span>
             </h1>
             <p className="max-w-xl text-base text-slate-300 sm:text-lg">
-              AIQuant helps you practice, analyze, and master the markets with live data,
-              smart signals, and a risk-free trading simulator built for serious traders.
+              AIQuant is a paper trading app for students. Use virtual money to place trades
+              and see how market moves affect your portfolio.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
@@ -89,7 +79,7 @@ const Landing = () => {
               to="/login?mode=register"
               className="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/30 transition hover:-translate-y-0.5 hover:bg-emerald-400"
             >
-              Get started free
+              Create an account
             </Link>
             <Link
               to="/login"
@@ -97,29 +87,21 @@ const Landing = () => {
             >
               Log in
             </Link>
-            <div className="flex items-center gap-3 text-xs text-slate-400">
-              <div className="flex -space-x-2">
-                <div className="h-8 w-8 rounded-full border border-slate-800 bg-slate-700" />
-                <div className="h-8 w-8 rounded-full border border-slate-800 bg-slate-600" />
-                <div className="h-8 w-8 rounded-full border border-slate-800 bg-slate-500" />
-              </div>
-              4.8/5 rating from active traders
-            </div>
           </div>
         </div>
 
         <div className="flex-1">
           <div className="relative mx-auto max-w-lg rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-6 shadow-2xl shadow-emerald-500/10 float-slow">
             <div className="flex items-center justify-between text-xs text-slate-400">
-              <span>Paper Account</span>
+              <span>Example paper account</span>
               <span className="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3 py-1 text-emerald-300">
-                +2.4% today
+                Sample data
               </span>
             </div>
-            <div className="mt-4 flex items-end justify-between">
+            <div className="mt-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
               <div>
                 <p className="text-sm text-slate-400">Balance</p>
-                <p className="text-3xl font-semibold text-white">₹100,000.00</p>
+                <p className="text-2xl font-semibold text-white sm:text-3xl">₹1,00,000.00</p>
               </div>
               <div className="text-right">
                 <p className="text-sm text-slate-400">Total P&L</p>
@@ -128,8 +110,7 @@ const Landing = () => {
             </div>
             <div className="mt-6 rounded-2xl border border-slate-800 bg-slate-950/60 p-4">
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Market Momentum</span>
-                <span className="text-emerald-300">LIVE</span>
+                <span>Example portfolio performance</span>
               </div>
               <div className="mt-4 h-32 w-full">
                 <svg viewBox="0 0 320 120" className="h-full w-full">
@@ -168,29 +149,10 @@ const Landing = () => {
         </div>
       </section>
 
-      <section className="relative z-10 mx-auto w-full max-w-6xl px-6">
-        <div className="grid gap-4 rounded-3xl border border-slate-800 bg-slate-900/70 p-6 shadow-lg shadow-emerald-500/10 sm:grid-cols-2 lg:grid-cols-4">
-          {STATS.map((stat) => (
-            <div key={stat.label} className="space-y-2">
-              <p className="text-2xl font-semibold text-white">{stat.value}</p>
-              <p className="text-xs uppercase tracking-[0.2em] text-slate-400">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-20 pt-20">
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-emerald-300">Features</p>
-            <h2 className="landing-heading mt-3 text-3xl font-semibold text-white sm:text-4xl">
-              Everything you need to trade smarter
-            </h2>
-          </div>
-          <div className="hidden text-sm text-slate-400 lg:block">
-            Real-time signals. Clean execution. Confidence builders.
-          </div>
-        </div>
+      <section className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-20">
+        <h2 className="landing-heading text-3xl font-semibold text-white sm:text-4xl">
+          What you can do with AIQuant
+        </h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURES.map((feature) => (
             <div
@@ -211,14 +173,9 @@ const Landing = () => {
         <div className="rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-8">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-center">
             <div className="flex-1">
-              <p className="text-xs uppercase tracking-[0.3em] text-emerald-300">How it works</p>
-              <h2 className="landing-heading mt-4 text-3xl font-semibold text-white sm:text-4xl">
-                Build a repeatable trading edge
+              <h2 className="landing-heading text-3xl font-semibold text-white sm:text-4xl">
+                How paper trading works
               </h2>
-              <p className="mt-4 text-sm text-slate-400">
-                Onboard in minutes, practice with live market flows, and sharpen every move with
-                structured reviews.
-              </p>
             </div>
             <div className="flex-1 space-y-4">
               {STEPS.map((step) => (
@@ -240,17 +197,14 @@ const Landing = () => {
       <section className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-24">
         <div className="rounded-3xl border border-emerald-500/30 bg-emerald-500/10 p-8 text-center">
           <h2 className="landing-heading text-3xl font-semibold text-white sm:text-4xl">
-            Ready to level up your trading?
+            Ready to place your first paper trade?
           </h2>
-          <p className="mt-4 text-sm text-emerald-100">
-            Join AIQuant today and get full access to insights, simulations, and live dashboards.
-          </p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link
               to="/login?mode=register"
               className="inline-flex items-center justify-center rounded-xl bg-emerald-400 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/30 transition hover:-translate-y-0.5 hover:bg-emerald-300"
             >
-              Create free account
+              Create an account
             </Link>
             <Link
               to="/login"
